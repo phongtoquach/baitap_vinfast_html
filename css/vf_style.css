@@ -1,0 +1,574 @@
+body {
+    font-family: sans-serif;
+    background-color: #fff;
+    margin: 0; /* de tran le */
+    font-size: 16px;
+    color: #3c3c3c;
+}
+
+#wrapper {
+    width: 100%;
+}
+
+header .header-nav, .header-right-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .header-nav {
+    padding: 16px 30px;
+    gap: 15px;
+}
+
+.header-nav .header-logo img {
+    width: auto;
+    height: 25px
+}
+
+/* Header top menu */
+.header-nav .header-main-menu ul {
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    gap: 30px;
+}
+
+.header-main-menu ul li a {
+    text-decoration: none;
+    color: #1f2125;
+}
+
+.header-right-menu {
+    gap: 15px;
+}
+
+#login-register-link {
+    text-decoration: none;
+    color: #007bff;
+}
+
+#btn-test-drive-register {
+    background-color: #1464F4;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 3px;
+    padding: 15px 24px;
+    margin-left: 30px;
+    cursor: pointer;
+}
+
+
+/* Top main banner */
+.main-banner {
+    margin: 0px;
+}
+
+.main-banner img {
+    width: 100%;
+    height: auto;
+}
+
+
+/* Cac san pham noi bat (featured) */
+.featured-product-section {
+    margin: 0px auto;
+    padding: 10px 65px;
+    text-align: center;
+    max-width: 1440px;
+}
+
+.featured-product-section .product-img img {
+    width: 60%;
+    height: auto;
+}
+
+.featured-product-section .product-specs {
+    border-top: 1px solid #D9E1E2;
+    padding-top: 15px;
+}
+
+.product-specs .spec-items-div {
+    width: 90%;
+    padding: 0px 60px;
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    gap: 30px;
+    font-size: 18px;
+}
+
+.spec-items-div .field-spec .field-spec-value {
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 6px;
+}
+
+.field-spec .field-spec-subvalue {
+    text-decoration: line-through;
+    font-size: 14px;
+}
+
+/* Featured - buttons */
+.featured-product-section .action-buttons-section {
+    margin-top: 20px;
+}
+
+.featured-product-section .action-buttons {
+    width: 100%;
+    display: flex;
+    justify-content: center;    /* can giua cac phan tu theo chieu ngang */
+    align-items: center;        /* can giua cac phan tu theo chieu doc */
+    gap: 20px;
+}
+
+.primary-btn {
+    width: 200px;
+    background-color: #1464F4;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 3px;
+    padding: 15px 24px;
+    cursor: pointer;
+}
+
+.second-btn {
+    width: 200px;
+    background-color: white;
+    color: #1464F4;
+    font-weight: bold;
+    border: 1px solid #1464F4;
+    border-radius: 3px;
+    padding: 15px 24px;
+    cursor: pointer;
+}
+
+#featured-motorbike {
+    margin-top: 15px;
+}
+
+
+/* Cac phu kien (normal products) */
+#vehicle-accessories-section {
+    margin: 0px auto;
+    padding: 10px 65px;
+    text-align: center;
+    max-width: 1440px;
+}
+
+#vehicle-accessories-section .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;
+}
+
+#vehicle-accessories-section .section-header a.show-more {
+    text-decoration: none;
+    color: #1464F4;
+    font-size: 16px;
+}
+
+.normal-product-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.normal-product-cards .product-card {
+    width: 320px;
+    background-color: #f7f9f9;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.normal-product-cards .product-card .product-thumb img {
+    width: 90%;
+    height: auto;
+}
+
+.product-card .product-name a, .product-card .product-price a {
+    text-decoration: none;
+    color: #3c3c3c;
+}
+
+.product-card .product-price {
+    margin-top: 10px;
+}
+.product-card .product-price a {
+    color: #1464F4;
+}
+
+
+/* Thong tin thiet bi sac, tram sac (battery) */
+#charge-info-section {
+    margin: 0px auto;
+    padding: 10px 15px;
+    max-width: 1440px;
+}
+
+#charge-info-section .container-div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+#charge-info-section .container-div .left-side {
+    width: 50%;
+}
+
+#charge-info-section .container-div .right-side {
+    width: 50%;
+}
+
+#car-charge-card {
+    background-image: url('../images/pin-oto-2.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 404px;
+    display: flex;
+    align-items: flex-end;
+}
+
+#motorbike-charge-card {
+    background-image: url('../images/pin-xe-may.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 404px;
+    margin-top: 20px;
+    display: flex;
+    align-items: flex-end;
+}
+
+#car-charge-card .card-content, #motorbike-charge-card .card-content {
+    background: linear-gradient(359deg, #000 0.54%, rgba(0, 0, 0, 0.00) 98.5%);
+    margin-bottom: 0px;
+    color: #fff;
+    padding: 10px 20px;
+}
+
+#car-charge-card a, #motorbike-charge-card a {
+    text-decoration: none;
+}
+
+.card-content .field-title {
+    font-size: 24px;
+    font-weight: bold;
+}
+.card-content .field-desc {
+    margin-top: 15px;
+}
+.card-content .field-view-detail {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* CHARGE INFO SECTION - RIGHT SIDE */
+.right-side .right-side-div {
+    background-color: #F7F9F9;
+    padding: 15px 20px;
+}
+.right-side .right-side-div .field-title {
+    color: #3c3c3c;
+    font-size: 24px;
+    font-weight: bold;
+}
+.right-side .right-side-div .field-desc {
+    margin-top: 15px;
+}
+.right-side .right-side-div .field-view-detail {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #1464F4;
+}
+.right-side .right-side-div .field-image {
+    margin-top: 35px;
+}
+.right-side .right-side-div .field-image img {
+    width: 100%;
+    height: auto;
+}
+
+
+/* BAO HANH VA DICH VU */
+#service-section {
+    margin: 0px auto;
+    padding: 10px 25px;
+    background-image: url('../images/service-2.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 700px;
+    display: flex;
+}
+
+#service-section .container-div {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding-top: 60px;
+    padding-left: 100px;
+    max-width: 33%;
+}
+
+#service-section .card-content .field-desc {
+    font-size: 20px;
+}
+
+#service-section .card-content .action-buttons-div {
+    margin-top: 20px;
+}
+
+#service-section .card-content .action-buttons {
+    width: 100%;
+    display: flex;
+    align-items: center;        /* can giua cac phan tu theo chieu doc */
+    gap: 20px;
+}
+
+
+/* THONG DIEP TINH THAN VN */
+#vn-spirit-section {
+    margin: 0px auto;
+    
+    background-image: url('../images/mlttvn.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 90%;
+    height: 560px;
+    display: flex;
+}
+
+#vn-spirit-section .container-div {
+    background: linear-gradient(270deg, rgba(22, 22, 0, 0.80) 8.43%, rgba(22, 22, 0, 0.00) 100%);
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 10px 25px;
+}
+
+#vn-spirit-section .card-div {
+    max-width: 35%;
+    margin-left: 50%;
+}
+
+#vn-spirit-section .card-div .card-content {
+    color: white;
+   
+}
+
+#vn-spirit-section .card-div .card-content .action-buttons-div {
+    margin-top: 20px;
+}
+
+
+/* THONG TIN CAC SHOWROOM */
+/* BAO HANH VA DICH VU */
+#showrooms-section {
+    margin: 15px auto;
+    display: flex;
+    padding: 10px 15px;
+    width: 90%;
+}
+
+#showrooms-section .container-div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+#showrooms-section #showrooms-card {
+    width: 50%;
+    background-image: url('../images/showroom.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 354px;
+    display: flex;
+    align-items: flex-end;
+}
+#showrooms-section #community-card {
+    width: 50%;
+    background-image: url('../images/community.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 354px;
+    display: flex;
+    align-items: flex-end;
+}
+#showrooms-section .card-content {
+    width: 100%;
+    background: linear-gradient(359deg, #000 0.54%, rgba(0, 0, 0, 0.00) 98.5%);
+    margin-bottom: 0px;
+    color: #fff;
+    padding: 10px 0px;
+}
+
+#showrooms-section .container-div .card-div a {
+    width: 100%;
+    padding: 0px;
+    text-decoration: none;
+    color: white;
+}
+
+#showrooms-section .card-content .field-title, #showrooms-section .card-content .field-view-detail {
+    margin-left: 20px;
+}
+
+
+/* SUBSCRIPTION */
+#subscription-section {
+    margin: 0px auto;
+    padding: 10px 25px;
+    background-image: url('../images/join-the-charge.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 369px;
+    display: flex;
+}
+
+#subscription-section .container-div {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding-top: 10px;
+    margin-left: 35%;
+    max-width: 40%;
+}
+
+#subscription-section .container-div .card-content {
+    text-align: center;
+    color: white;
+}
+
+#subscription-section .card-content .field-title {
+    font-size: 30px;
+}
+
+#subscription-section .card-content .field-desc {
+    font-size: 20px;
+}
+
+#subscription-section .card-content .form-div {
+    margin-top: 15px;
+}
+#subscription-section .form-div .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0px;
+}
+#subscription-section .card-content .form-div .txt-email {
+    width: 450px;
+    height: 48px;
+    border: none;
+    background: #fff;
+    padding-left: 15px;
+    font-size: 15px;
+}
+#subscription-section .card-content .form-div .primary-btn {
+    width: 120px;
+    height: 50px;
+    border-radius: 0px;
+}
+#subscription-section .card-content .form-div .note-div {
+    font-size: 12px;
+    margin-top: 12px;
+}
+#subscription-section .card-content .form-div .note-div a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+
+/* FOOTER */
+#footer-section {
+    width: 90%;
+    margin: 0px auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+#footer-section .company-info {
+    width: 80%;
+}
+
+#footer-section .company-info .logo img {
+    width: 202px;
+    height: 45px;
+}
+
+#footer-section .company-info .info {
+    font-size: 14px;
+}
+#footer-section .company-info .info .info-row {
+    margin-top: 25px;
+}
+
+#footer-section .footer-menu-div ul {
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+}
+.footer-menu-div li {
+    margin-top: 20px;
+}
+.footer-menu-div li a {
+    text-decoration: none;
+    color: #3c3c3c;
+    font-weight: bold;
+}
+
+.customer-care-div .cc-card {
+    margin-top: 20px;
+}
+.customer-care-div .cc-card .cc-info {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.customer-care-div .cc-card .cc-info .info-icon {
+    width: 20px;
+}
+.cc-card .cc-info .info-text a {
+    text-decoration: none;
+    color: #1464F4;
+}
+
+.customer-care-div .social-icons {
+    margin-top: 15px;
+}
+
+.copyrights-div {
+    margin-top: 120px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 10px;
+}
+
+.copyrights-div .bct-div img {
+    width: 153px;
+    height: 58px;
+}
